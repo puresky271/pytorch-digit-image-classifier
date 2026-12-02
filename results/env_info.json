@@ -1,0 +1,11 @@
+{
+  "os": "Windows 11 (AMD64)",
+  "python_version": "3.14.2",
+  "torch_version": "2.11.0+cpu",
+  "torchvision_version": "0.26.0+cpu",
+  "cuda_available": false,
+  "device": "cpu",
+  "cpu_logical_cores": 16,
+  "torch_num_threads": 16,
+  "mkldnn_enabled": true
+}

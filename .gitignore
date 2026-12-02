@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Datasets (auto-downloaded on first run)
+data/
+
+# LaTeX build artifacts
+report/*.aux
+report/*.log
+report/*.toc
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+report/*.xdv
+report/*.lof
+report/*.lot
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,219 @@
+{
+  "epochs": 5,
+  "train_subset_size": 10000,
+  "ablation": {
+    "optimizers": [
+      {
+        "label": "SGD (lr=0.01)",
+        "optimizer": "sgd",
+        "lr": 0.01,
+        "batch_size": 128,
+        "best_val_acc": 0.9538,
+        "test_acc": 0.9583,
+        "total_time_sec": 31.55,
+        "val_acc_curve": [
+          0.8752,
+          0.93,
+          0.9434,
+          0.9538,
+          0.9098
+        ],
+        "train_loss_curve": [
+          1.5421,
+          0.7786,
+          0.49898,
+          0.36656,
+          0.29592
+        ]
+      },
+      {
+        "label": "SGD+Momentum (lr=0.01)",
+        "optimizer": "sgd_momentum",
+        "lr": 0.01,
+        "batch_size": 128,
+        "best_val_acc": 0.9792,
+        "test_acc": 0.9823,
+        "total_time_sec": 30.15,
+        "val_acc_curve": [
+          0.957,
+          0.9746,
+          0.9682,
+          0.9762,
+          0.9792
+        ],
+        "train_loss_curve": [
+          0.71604,
+          0.15408,
+          0.10775,
+          0.0819,
+          0.07532
+        ]
+      },
+      {
+        "label": "Adam (lr=0.001)",
+        "optimizer": "adam",
+        "lr": 0.001,
+        "batch_size": 128,
+        "best_val_acc": 0.984,
+        "test_acc": 0.9847,
+        "total_time_sec": 30.97,
+        "val_acc_curve": [
+          0.9668,
+          0.9786,
+          0.979,
+          0.9802,
+          0.984
+        ],
+        "train_loss_curve": [
+          0.55015,
+          0.12673,
+          0.08291,
+          0.06175,
+          0.0567
+        ]
+      }
+    ],
+    "learning_rates": [
+      {
+        "label": "LR = 1e-2",
+        "optimizer": "adam",
+        "lr": 0.01,
+        "batch_size": 128,
+        "best_val_acc": 0.9706,
+        "test_acc": 0.9758,
+        "total_time_sec": 27.96,
+        "val_acc_curve": [
+          0.9604,
+          0.9364,
+          0.969,
+          0.9706,
+          0.9582
+        ],
+        "train_loss_curve": [
+          0.31984,
+          0.10228,
+          0.07823,
+          0.07096,
+          0.06826
+        ]
+      },
+      {
+        "label": "LR = 1e-3",
+        "optimizer": "adam",
+        "lr": 0.001,
+        "batch_size": 128,
+        "best_val_acc": 0.984,
+        "test_acc": 0.9847,
+        "total_time_sec": 30.97,
+        "val_acc_curve": [
+          0.9668,
+          0.9786,
+          0.979,
+          0.9802,
+          0.984
+        ],
+        "train_loss_curve": [
+          0.55015,
+          0.12673,
+          0.08291,
+          0.06175,
+          0.0567
+        ]
+      },
+      {
+        "label": "LR = 1e-4",
+        "optimizer": "adam",
+        "lr": 0.0001,
+        "batch_size": 128,
+        "best_val_acc": 0.9662,
+        "test_acc": 0.9701,
+        "total_time_sec": 29.99,
+        "val_acc_curve": [
+          0.875,
+          0.9444,
+          0.9526,
+          0.963,
+          0.9662
+        ],
+        "train_loss_curve": [
+          1.55209,
+          0.78888,
+          0.5218,
+          0.38666,
+          0.30765
+        ]
+      }
+    ],
+    "batch_sizes": [
+      {
+        "label": "BS = 32",
+        "optimizer": "adam",
+        "lr": 0.001,
+        "batch_size": 32,
+        "best_val_acc": 0.9842,
+        "test_acc": 0.9866,
+        "total_time_sec": 43.02,
+        "val_acc_curve": [
+          0.972,
+          0.9692,
+          0.9636,
+          0.9808,
+          0.9842
+        ],
+        "train_loss_curve": [
+          0.35519,
+          0.10222,
+          0.07814,
+          0.05784,
+          0.06074
+        ]
+      },
+      {
+        "label": "BS = 64",
+        "optimizer": "adam",
+        "lr": 0.001,
+        "batch_size": 64,
+        "best_val_acc": 0.9828,
+        "test_acc": 0.9847,
+        "total_time_sec": 29.93,
+        "val_acc_curve": [
+          0.9702,
+          0.9762,
+          0.9824,
+          0.9812,
+          0.9828
+        ],
+        "train_loss_curve": [
+          0.4262,
+          0.10391,
+          0.07333,
+          0.05568,
+          0.04874
+        ]
+      },
+      {
+        "label": "BS = 256",
+        "optimizer": "adam",
+        "lr": 0.001,
+        "batch_size": 256,
+        "best_val_acc": 0.9812,
+        "test_acc": 0.9834,
+        "total_time_sec": 28.81,
+        "val_acc_curve": [
+          0.9188,
+          0.9736,
+          0.9784,
+          0.9802,
+          0.9812
+        ],
+        "train_loss_curve": [
+          0.75798,
+          0.1909,
+          0.11134,
+          0.08173,
+          0.07611
+        ]
+      }
+    ]
+  }
+}
